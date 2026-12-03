@@ -81,12 +81,28 @@ def fetch_yahoo_series(symbol: str, range_str: str = "2y") -> dict[str, float]:
 
 def fetch_treasury_par_curve_year(year: int) -> list[dict[str, Any]]:
     """从美国财政部官网拉取指定年份的每日官方平价国债收益率曲线 CSV。"""
-    url = (
-        f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
-        f"daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
-        f"&field_tdr_date_value={year}&page&_format=csv"
-    )
-    text = _http_get(url, timeout=18)
+    urls = [
+        f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-{year}.csv",
+        (
+            f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+            f"daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
+            f"&field_tdr_date_value={year}&page&_format=csv"
+        ),
+    ]
+    text = ""
+    last_err: Exception | None = None
+    for url in urls:
+        try:
+            text = _http_get(url, timeout=18)
+            if "Date" in text:
+                break
+        except Exception as exc:
+            last_err = exc
+            text = ""
+    if not text:
+        if last_err is not None:
+            raise last_err
+        return []
     reader = csv.DictReader(io.StringIO(text))
     rows: list[dict[str, Any]] = []
     for raw in reader:
@@ -503,9 +519,12 @@ def build_spread_markdown(dataset: dict[str, Any], png_rel_name: str) -> tuple[s
             f"| **{s['title_cn']}** | {s['formula_cn']} | {c_bp} | {d1} | {d5} | {d20} | {rng} | {mn} | {pct} | {inv} | {s['status_cn']} |"
         )
 
+    last_r = dataset["records"][-1]
+    par_3m_str = f"{last_r['tsy_3m_par']:.2f}%" if last_r.get("tsy_3m_par") is not None else "暂无"
+    sp_par_3m_str = f"{round(last_r['sp_10y_3m_par_bp']):+d} 个基点" if last_r.get("sp_10y_3m_par_bp") is not None else "暂无"
     lines.extend([
         "",
-        "> **口径差异贴心提示**：二级市场盘面指数 `^IRX`（4.15%）按 **360天贴现率口径** 报价，所得10年期减13周利差为 **+77 个基点**；而美国财政部官方每日曲线表中的3个月国债（4.37%）按 **365天平价债券等价收益率口径** 报价，同口径下10年期减3个月利差为 **+55 个基点**。两者方向一致、均处于显著正斜率区间。",
+        f"> **口径差异贴心提示**：二级市场盘面指数 `^IRX`（{dataset['anchor_13w_pct']:.2f}%）按 **360天贴现率口径** 报价，所得10年期减13周利差为 **{dataset['anchor_spread_10y_13w_bp']:+d} 个基点**；而美国财政部官方每日曲线表中的3个月国债（{par_3m_str}）按 **365天平价债券等价收益率口径** 报价，同口径下10年期减3个月利差为 **{sp_par_3m_str}**。两者方向一致、均处于显著正斜率区间。",
         "",
         "---",
         "",

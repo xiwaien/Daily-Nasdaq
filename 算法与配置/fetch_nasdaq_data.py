@@ -118,9 +118,22 @@ SEC_8K_ITEM_CN: dict[str, str] = {
 
 
 def _http_get_text(url: str, user_agent: str = "Mozilla/5.0", timeout: int = 15) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": user_agent})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+    import time
+    candidates = [url]
+    if "query1.finance.yahoo.com" in url:
+        candidates.append(url.replace("query1.finance.yahoo.com", "query2.finance.yahoo.com"))
+    last_exc: Exception | None = None
+    for attempt in range(3):
+        target = candidates[attempt % len(candidates)]
+        try:
+            req = urllib.request.Request(target, headers={"User-Agent": user_agent})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", errors="ignore")
+        except Exception as exc:
+            last_exc = exc
+            time.sleep(0.8 * (attempt + 1))
+    assert last_exc is not None
+    raise last_exc
 
 
 def fetch_symbol(symbol: str, name: str, name_cn: str, category: str) -> dict[str, Any]:
