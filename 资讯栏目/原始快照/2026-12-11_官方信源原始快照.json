@@ -146,12 +146,12 @@
         "name_cn": "比特币价格",
         "group_cn": "流动性与风险偏好",
         "meaning_cn": "全天候交易的高弹性风险资产，反映全球投机流动性松紧",
-        "date": "2026-12-12",
-        "close": 47509.15,
-        "prev_close": 46876.63,
-        "diff_1d": 632.52,
-        "chg_1d_pct": 1.35,
-        "chg_5d_pct": 2.37
+        "date": "2026-12-13",
+        "close": 48344.25,
+        "prev_close": 47602.06,
+        "diff_1d": 742.19,
+        "chg_1d_pct": 1.56,
+        "chg_5d_pct": 2.21
       },
       {
         "symbol": "^RUT",
@@ -332,6 +332,30 @@
     "federal_register_trade_tech": [
       {
         "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-14",
+        "doc_type": "Notice",
+        "title_raw": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Import, End-User, Delivery Verification Certificates and Firearms Entry Clearance Requirements",
+        "abstract_raw": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+        "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25325/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-14",
+        "doc_type": "Notice",
+        "title_raw": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Rated Orders Under the Defense Priorities and Allocations System (DPAS)",
+        "abstract_raw": "The Department of Commerce, in accordance with the Paperwork Reduction Act of 1995 (PRA), invites the general public and other Federal agencies to comment on proposed, and continuing information collections, which helps us assess the impact of our information collection requirements and minimize the public's reporting burden. The purpose of this notice is to allow for 60 days of public comment preceding submission of the collection to OMB.",
+        "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25321/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-14",
+        "doc_type": "Notice",
+        "title_raw": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Directive Allocation Orders Under the Defense Priorities and Allocations System in Response to Presidential Determination on Recoverable Critical Minerals and Materials",
+        "abstract_raw": null,
+        "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25319/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
         "date": "2026-12-10",
         "doc_type": "Rule",
         "title_raw": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
@@ -369,30 +393,6 @@
         "title_raw": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
         "abstract_raw": "This notice issues clarifications to modify certain existing heading numbers and article descriptions and creates new heading numbers in subchapter III of chapter 99 of the Harmonized Tariff Schedule of the United States (HTSUS) that will be used to implement Proclamation 11052 of August 6, 2026, \"Adjusting Imports of Polysilicon and Its Derivatives Into the United States\" (Proclamation). This notice also modifies a note in subchapter III of chapter 99 of the HTSUS to clarify the conditions under which the additional polysilicon specific tariffs may be modified for polysilicon importers. Finally, this notice modifies subchapter III of chapter 99 of the HTSUS to exclude products subject to additional duties imposed pursuant to the Proclamation from the additional duties imposed pursuant to Section 301(b) and Section 304(a) of the Trade Act of 1974, as amended, on July 24, 2026 (91 FR 47318). For clarity, updated Annexes I and II incorporating these changes are attached to this notice.",
         "link": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed"
-      },
-      {
-        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
-        "date": "2026-12-04",
-        "doc_type": "Notice",
-        "title_raw": "Technical Corrections to the Harmonized Tariff Schedule of the United States",
-        "abstract_raw": "The United States Trade Representative (Trade Representative) is making technical corrections to the Harmonized Tariff Schedule of the United States (HTSUS), as set forth in the Annex to this notice.",
-        "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states"
-      },
-      {
-        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
-        "date": "2026-12-04",
-        "doc_type": "Notice",
-        "title_raw": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
-        "abstract_raw": null,
-        "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia"
-      },
-      {
-        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
-        "date": "2026-12-03",
-        "doc_type": "Notice",
-        "title_raw": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-        "abstract_raw": "The United States Trade Representative (Trade Representative) has determined that Cambodia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Cambodia, except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
-        "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
       }
     ],
     "ustr_and_bea_releases": [
