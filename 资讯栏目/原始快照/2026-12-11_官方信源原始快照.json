@@ -62,12 +62,12 @@
         "name_cn": "美元指数",
         "group_cn": "汇率与全球流动性",
         "meaning_cn": "反映美元对主要货币强弱，走强往往压制跨国科技股海外折算收益",
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "close": 105.51,
-        "prev_close": 105.67,
-        "diff_1d": -0.16,
-        "chg_1d_pct": -0.15,
-        "chg_5d_pct": 0.58
+        "prev_close": 105.51,
+        "diff_1d": 0.0,
+        "chg_1d_pct": 0.0,
+        "chg_5d_pct": 0.83
       },
       {
         "symbol": "^IRX",
@@ -122,36 +122,36 @@
         "name_cn": "纽约黄金期货",
         "group_cn": "避险与通胀预期",
         "meaning_cn": "衡量央行购金、地缘避险需求及实际利率预期",
-        "date": "2026-12-11",
-        "close": 3743.7,
-        "prev_close": 3745.8,
-        "diff_1d": -2.1,
-        "chg_1d_pct": -0.06,
-        "chg_5d_pct": -1.05
+        "date": "2026-12-14",
+        "close": 3726.4,
+        "prev_close": 3743.7,
+        "diff_1d": -17.3,
+        "chg_1d_pct": -0.46,
+        "chg_5d_pct": -1.54
       },
       {
         "symbol": "CL=F",
         "name_cn": "纽约原油期货",
         "group_cn": "避险与通胀预期",
         "meaning_cn": "衡量能源通胀输入压力与全球工业活动景气度",
-        "date": "2026-12-11",
-        "close": 77.2,
-        "prev_close": 81.91,
-        "diff_1d": -4.71,
-        "chg_1d_pct": -5.75,
-        "chg_5d_pct": -7.16
+        "date": "2026-12-14",
+        "close": 77.87,
+        "prev_close": 77.2,
+        "diff_1d": 0.67,
+        "chg_1d_pct": 0.87,
+        "chg_5d_pct": -4.56
       },
       {
         "symbol": "BTC-USD",
         "name_cn": "比特币价格",
         "group_cn": "流动性与风险偏好",
         "meaning_cn": "全天候交易的高弹性风险资产，反映全球投机流动性松紧",
-        "date": "2026-12-13",
-        "close": 48344.25,
+        "date": "2026-12-14",
+        "close": 47348.15,
         "prev_close": 47602.06,
-        "diff_1d": 742.19,
-        "chg_1d_pct": 1.56,
-        "chg_5d_pct": 2.21
+        "diff_1d": -253.91,
+        "chg_1d_pct": -0.53,
+        "chg_5d_pct": 0.11
       },
       {
         "symbol": "^RUT",
