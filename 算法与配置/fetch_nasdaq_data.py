@@ -151,17 +151,29 @@ def fetch_symbol(symbol: str, name: str, name_cn: str, category: str) -> dict[st
     lows_raw = quote["low"]
     volumes_raw = quote["volume"]
 
-    rows = [
-        (
-            datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d"),
-            c,
-            h,
-            l,
-            v if v is not None else 0,
-        )
-        for ts, c, h, l, v in zip(timestamps, closes_raw, highs_raw, lows_raw, volumes_raw)
-        if c is not None
-    ]
+    reg_price = meta.get("regularMarketPrice")
+    reg_time = meta.get("regularMarketTime")
+    reg_dt = (
+        datetime.fromtimestamp(reg_time, tz=timezone.utc).strftime("%Y-%m-%d")
+        if reg_time is not None
+        else None
+    )
+    last_idx = len(timestamps) - 1
+    rows: list[tuple[str, float, Any, Any, Any]] = []
+    for i, (ts, c, h, l, v) in enumerate(
+        zip(timestamps, closes_raw, highs_raw, lows_raw, volumes_raw)
+    ):
+        dt_str = datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
+        if c is None and i == last_idx and reg_price is not None and reg_dt == dt_str:
+            c = float(reg_price)
+            if h is None or h == 0:
+                h = meta.get("regularMarketDayHigh") or c
+            if l is None or l == 0:
+                l = meta.get("regularMarketDayLow") or c
+            if not v:
+                v = meta.get("regularMarketVolume") or 0
+        if c is not None:
+            rows.append((dt_str, c, h, l, v if v is not None else 0))
     closes = [r[1] for r in rows]
     volumes = [r[4] for r in rows]
     last_date = rows[-1][0]
@@ -232,13 +244,24 @@ def _fetch_one_sentiment(item: tuple[str, str, str, str]) -> dict[str, Any]:
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{encoded}?range=3mo&interval=1d"
     payload = json.loads(_http_get_text(url))
     res = payload["chart"]["result"][0]
+    meta = res["meta"]
+    reg_price = meta.get("regularMarketPrice")
+    reg_time = meta.get("regularMarketTime")
+    reg_dt = (
+        datetime.fromtimestamp(reg_time, tz=timezone.utc).strftime("%Y-%m-%d")
+        if reg_time is not None
+        else None
+    )
     ts_list = res["timestamp"]
     closes_raw = res["indicators"]["quote"][0]["close"]
-    rows = [
-        (datetime.fromtimestamp(t, tz=timezone.utc).strftime("%Y-%m-%d"), c)
-        for t, c in zip(ts_list, closes_raw)
-        if c is not None
-    ]
+    last_idx = len(ts_list) - 1
+    rows: list[tuple[str, float]] = []
+    for i, (t, c) in enumerate(zip(ts_list, closes_raw)):
+        dt_str = datetime.fromtimestamp(t, tz=timezone.utc).strftime("%Y-%m-%d")
+        if c is None and i == last_idx and reg_price is not None and reg_dt == dt_str:
+            c = float(reg_price)
+        if c is not None:
+            rows.append((dt_str, c))
     closes = [r[1] for r in rows]
     lc = closes[-1]
     pc = closes[-2]

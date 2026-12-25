@@ -1,0 +1,600 @@
+{
+  "latest_trading_date": "2026-12-24",
+  "market_sentiment": {
+    "composite_score": 66.1,
+    "regime_cn": "温和乐观（风险偏好改善）",
+    "breadth_1d_pct": 68.4,
+    "up_stocks": 13,
+    "total_stocks": 19,
+    "above_ma20_count": 16,
+    "above_ma50_count": 9,
+    "above_ma200_count": 10,
+    "spread_10y_3m_bp": 70,
+    "spread_30y_10y_bp": 40,
+    "tech_vol_spread": 5.32,
+    "hyg_tlt_ratio": 0.9586,
+    "hyg_tlt_chg_pct": 0.5,
+    "summary_notes_cn": [
+      "期权波动层面：标普500恐慌指数收于 14.82（单日 -5.48%），纳指100波动率指数收于 20.14，科技股相对大盘仍保有 +5.32 点的额外波动溢价。",
+      "尾部风险层面：黑天鹅偏度指数报 152.37，显示机构防范极端尾部暴跌的对冲需求偏高。",
+      "利率与美债层面：10年期美债收益率报 5.03%，10年期减13周美债期限利差为 +70 个基点，收益率曲线维持正斜率（未倒挂）。",
+      "跨资产信用层面：高收益公司债与长期国债比值报 0.9586（单日 +0.50%），信用债表现优于长端国债，债市资金偏向承担风险。"
+    ],
+    "indicators": [
+      {
+        "symbol": "^VIX",
+        "name_cn": "标普500恐慌指数",
+        "group_cn": "期权恐慌与波动",
+        "meaning_cn": "数值越高代表市场避险恐慌越重，低于20偏乐观，高于30属恐慌区间",
+        "date": "2026-12-24",
+        "close": 14.82,
+        "prev_close": 15.68,
+        "diff_1d": -0.86,
+        "chg_1d_pct": -5.48,
+        "chg_5d_pct": -27.28
+      },
+      {
+        "symbol": "^VXN",
+        "name_cn": "纳指100波动率指数",
+        "group_cn": "期权恐慌与波动",
+        "meaning_cn": "专门衡量纳斯达克科技权重股的隐含波动与期权对冲热度",
+        "date": "2026-12-24",
+        "close": 20.14,
+        "prev_close": 21.07,
+        "diff_1d": -0.93,
+        "chg_1d_pct": -4.41,
+        "chg_5d_pct": -25.71
+      },
+      {
+        "symbol": "^SKEW",
+        "name_cn": "黑天鹅尾部偏度指数",
+        "group_cn": "期权恐慌与波动",
+        "meaning_cn": "衡量机构买入极端暴跌保护期权的意愿，高于140提示尾部防范升温",
+        "date": "2026-12-24",
+        "close": 152.37,
+        "prev_close": 154.8,
+        "diff_1d": -2.43,
+        "chg_1d_pct": -1.57,
+        "chg_5d_pct": 8.06
+      },
+      {
+        "symbol": "DX-Y.NYB",
+        "name_cn": "美元指数",
+        "group_cn": "汇率与全球流动性",
+        "meaning_cn": "反映美元对主要货币强弱，走强往往压制跨国科技股海外折算收益",
+        "date": "2026-12-24",
+        "close": 106.06,
+        "prev_close": 106.37,
+        "diff_1d": -0.31,
+        "chg_1d_pct": -0.29,
+        "chg_5d_pct": 0.01
+      },
+      {
+        "symbol": "^IRX",
+        "name_cn": "13周美债收益率",
+        "group_cn": "利率与美联储预期",
+        "meaning_cn": "紧贴美联储近期基准利率预期的短端资金利率指标",
+        "date": "2026-12-24",
+        "close": 4.33,
+        "prev_close": 4.34,
+        "diff_1d": -0.01,
+        "chg_1d_pct": -0.12,
+        "chg_5d_pct": 1.17
+      },
+      {
+        "symbol": "^FVX",
+        "name_cn": "5年期美债收益率",
+        "group_cn": "利率与美联储预期",
+        "meaning_cn": "反映市场对未来中期利率路径与信贷成本的定价",
+        "date": "2026-12-24",
+        "close": 4.86,
+        "prev_close": 4.87,
+        "diff_1d": -0.01,
+        "chg_1d_pct": -0.14,
+        "chg_5d_pct": 1.19
+      },
+      {
+        "symbol": "^TNX",
+        "name_cn": "10年期美债收益率",
+        "group_cn": "利率与美联储预期",
+        "meaning_cn": "全球科技股估值折现之锚，收益率上行直接压制高估值成长股",
+        "date": "2026-12-24",
+        "close": 5.03,
+        "prev_close": 5.03,
+        "diff_1d": 0.0,
+        "chg_1d_pct": 0.0,
+        "chg_5d_pct": 1.15
+      },
+      {
+        "symbol": "^TYX",
+        "name_cn": "30年期美债收益率",
+        "group_cn": "利率与美联储预期",
+        "meaning_cn": "反映超长期经济增长、通胀粘性与财政发债供给压力",
+        "date": "2026-12-24",
+        "close": 5.43,
+        "prev_close": 5.43,
+        "diff_1d": 0.01,
+        "chg_1d_pct": 0.11,
+        "chg_5d_pct": 1.27
+      },
+      {
+        "symbol": "GC=F",
+        "name_cn": "纽约黄金期货",
+        "group_cn": "避险与通胀预期",
+        "meaning_cn": "衡量央行购金、地缘避险需求及实际利率预期",
+        "date": "2026-12-24",
+        "close": 3646.7,
+        "prev_close": 3618.6,
+        "diff_1d": 28.1,
+        "chg_1d_pct": 0.78,
+        "chg_5d_pct": -2.35
+      },
+      {
+        "symbol": "CL=F",
+        "name_cn": "纽约原油期货",
+        "group_cn": "避险与通胀预期",
+        "meaning_cn": "衡量能源通胀输入压力与全球工业活动景气度",
+        "date": "2026-12-24",
+        "close": 80.93,
+        "prev_close": 81.29,
+        "diff_1d": -0.36,
+        "chg_1d_pct": -0.44,
+        "chg_5d_pct": -0.71
+      },
+      {
+        "symbol": "BTC-USD",
+        "name_cn": "比特币价格",
+        "group_cn": "流动性与风险偏好",
+        "meaning_cn": "全天候交易的高弹性风险资产，反映全球投机流动性松紧",
+        "date": "2026-12-25",
+        "close": 49288.35,
+        "prev_close": 46998.79,
+        "diff_1d": 2289.57,
+        "chg_1d_pct": 4.87,
+        "chg_5d_pct": 4.76
+      },
+      {
+        "symbol": "^RUT",
+        "name_cn": "罗素2000小盘股指数",
+        "group_cn": "跨市场广度与轮动",
+        "meaning_cn": "反映美国本土中小市值企业表现及内需风险偏好",
+        "date": "2026-12-24",
+        "close": 2701.4,
+        "prev_close": 2688.78,
+        "diff_1d": 12.62,
+        "chg_1d_pct": 0.47,
+        "chg_5d_pct": 1.26
+      },
+      {
+        "symbol": "^DJI",
+        "name_cn": "道琼斯工业平均指数",
+        "group_cn": "跨市场广度与轮动",
+        "meaning_cn": "反映传统工业、金融与消费蓝筹股表现，用于对比科技与价值轮动",
+        "date": "2026-12-24",
+        "close": 50539.15,
+        "prev_close": 50106.46,
+        "diff_1d": 432.69,
+        "chg_1d_pct": 0.86,
+        "chg_5d_pct": 3.2
+      },
+      {
+        "symbol": "HYG",
+        "name_cn": "高收益公司债基金",
+        "group_cn": "债市信用风险偏好",
+        "meaning_cn": "代表高风险企业信用债价格，走强意味着资金愿意承担信用风险",
+        "date": "2026-12-24",
+        "close": 76.37,
+        "prev_close": 76.2,
+        "diff_1d": 0.17,
+        "chg_1d_pct": 0.22,
+        "chg_5d_pct": 0.14
+      },
+      {
+        "symbol": "TLT",
+        "name_cn": "20年期以上长端美债基金",
+        "group_cn": "债市信用风险偏好",
+        "meaning_cn": "代表长期国债避险资产价格，与高收益债比值可量化风险偏好",
+        "date": "2026-12-24",
+        "close": 79.67,
+        "prev_close": 79.89,
+        "diff_1d": -0.22,
+        "chg_1d_pct": -0.28,
+        "chg_5d_pct": -1.13
+      }
+    ],
+    "errors": []
+  },
+  "official_sources": {
+    "采集原则": "仅收录美联储、纽约联储、美国联邦公报、美国商务部工业与安全局、美国贸易代表办公室、美国经济分析局、欧洲央行及美国证监会法定公告，严禁混入未经官方证实的市场传闻。",
+    "nyfed_rates": [
+      {
+        "type": "EFFR",
+        "name_cn": "联邦基金有效利率（EFFR）",
+        "effective_date": "2026-12-23",
+        "rate_pct": 4.14,
+        "volume_billions": 99
+      },
+      {
+        "type": "OBFR",
+        "name_cn": "隔夜银行融资利率（OBFR）",
+        "effective_date": "2026-12-23",
+        "rate_pct": 4.13,
+        "volume_billions": 190
+      },
+      {
+        "type": "TGCR",
+        "name_cn": "三方一般抵押品利率（TGCR）",
+        "effective_date": "2026-12-23",
+        "rate_pct": 4.17,
+        "volume_billions": 1286
+      },
+      {
+        "type": "BGCR",
+        "name_cn": "广义一般抵押品利率（BGCR）",
+        "effective_date": "2026-12-23",
+        "rate_pct": 4.17,
+        "volume_billions": 1323
+      },
+      {
+        "type": "SOFR",
+        "name_cn": "担保隔夜融资利率（SOFR）",
+        "effective_date": "2026-12-23",
+        "rate_pct": 4.19,
+        "volume_billions": 3241
+      }
+    ],
+    "fed_monetary_and_speeches": [
+      {
+        "source_cn": "美联储货币政策官方公报",
+        "date": "2026-12-09",
+        "title_raw": "Federal Reserve issues FOMC statement",
+        "description_raw": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "source_cn": "美联储货币政策官方公报",
+        "date": "2026-12-09",
+        "title_raw": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "description_raw": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+      },
+      {
+        "source_cn": "美联储货币政策官方公报",
+        "date": "2026-11-24",
+        "title_raw": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+        "description_raw": "Minutes of the Board&#39;s discount rate meetings on October 19 and October 28, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+      },
+      {
+        "source_cn": "美联储货币政策官方公报",
+        "date": "2026-11-18",
+        "title_raw": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+        "description_raw": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
+      },
+      {
+        "source_cn": "美联储货币政策官方公报",
+        "date": "2026-11-12",
+        "title_raw": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "description_raw": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+      },
+      {
+        "source_cn": "美联储官员正式演讲稿",
+        "date": "2026-12-18",
+        "title_raw": "Bowman, Opening Remarks",
+        "description_raw": "Speech At the Policy Roundtable: A Discussion with Federal and State  Financial Regulators and Industry Leaders, Little Rock, Arkansas",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm"
+      },
+      {
+        "source_cn": "美联储官员正式演讲稿",
+        "date": "2026-12-16",
+        "title_raw": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+        "description_raw": "Speech At &quot;Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies&quot; Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+      },
+      {
+        "source_cn": "美联储官员正式演讲稿",
+        "date": "2026-12-15",
+        "title_raw": "Bowman, Introductory Remarks",
+        "description_raw": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+      },
+      {
+        "source_cn": "美联储官员正式演讲稿",
+        "date": "2026-12-11",
+        "title_raw": "Cook, Continuous Improvement in Financial Stability Analysis",
+        "description_raw": "Speech At the New York Association for Business Economics, New York, New York",
+        "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+      },
+      {
+        "source_cn": "美联储官员正式演讲稿",
+        "date": "2026-11-25",
+        "title_raw": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+        "description_raw": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
+      },
+      {
+        "source_cn": "美联储官员正式演讲稿",
+        "date": "2026-11-20",
+        "title_raw": "Cook, The U.S. Economy in Global Context",
+        "description_raw": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+        "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm"
+      }
+    ],
+    "federal_register_trade_tech": [
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-28",
+        "doc_type": "Notice",
+        "title_raw": "Determination Regarding Price-Based Beef Safeguard Under the U.S.-Australia Free Trade Agreement",
+        "abstract_raw": "The Office of the United States Trade Representative (USTR) is providing notice that, based on the monthly average index price for Wholesale Boxed Beef Cut-Out Value Select 1-3 Central U.S. 600-750 pounds as reported by the U.S. Department of Agriculture (USDA), USTR has determined that the trigger price criterion of the price-based beef safeguard under the U.S.-Australia Free Trade Agreement has not been met. As such, the price-based safeguard and additional duties for certain beef products of Australia as described in U.S. note 8(c) to subchapter XXII to chapter 98 of the Harmonized Tariff Schedule of the United States (HTSUS) do not apply.",
+        "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26229/determination-regarding-price-based-beef-safeguard-under-the-us-australia-free-trade-agreement"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-22",
+        "doc_type": "Rule",
+        "title_raw": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+        "abstract_raw": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, and material quantity and value. BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
+        "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-22",
+        "doc_type": "Rule",
+        "title_raw": "Additions and Revisions to the Entity List",
+        "abstract_raw": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States. This final rule also modifies three existing entries on the Entity List: two entries under Malaysia and one entry under Singapore.",
+        "link": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-21",
+        "doc_type": "Rule",
+        "title_raw": "Export Administration Regulations: Combined Space Reform (CSR)",
+        "abstract_raw": "This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV (1400-AE73) (State IFR)). It also creates a new license exception and expands the scope of an existing license exception in the EAR. The new License Exception Commercial Space Activities (CSA) will authorize exports, reexports, and transfers (in- country) of certain items intended for eligible programs or use in space tourism and research, and the expanded License Exception Aircraft, vessels and spacecraft (AVS) will authorize retrieval of spacecraft after splash down. The new License Exception CSA will include most of the Artemis Programs, as well as several other NASA programs, but will not include the Human Landing System (HLS) at this time. The list of programs authorized under License Exception CSA is not static and agencies will update this list consistent with Administration space policy priorities while safeguarding national security.",
+        "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-16",
+        "doc_type": "Notice",
+        "title_raw": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+        "abstract_raw": "The United States Trade Representative (Trade Representative) has determined that Mexico's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act).",
+        "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-16",
+        "doc_type": "Notice",
+        "title_raw": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+        "abstract_raw": "On November 3, 2026, the Secretary of Commerce initiated an investigation to determine the effects on the national security of imports of batteries and their derivatives. For purposes of this investigation, the scope includes batteries and their parts and components, as well as battery energy storage systems, including items used to connect batteries and battery energy storage systems to end-use electrical systems or the electrical grid such as inverters or other power conversion systems, capacitors, and battery management systems. This investigation has been initiated under section 232 of the Trade Expansion Act of 1962, as amended (Section 232). Interested parties are invited to submit written comments, data, analyses, or other information pertinent to the investigation to the Department of Commerce's (Department) Bureau of Industry and Security (BIS). This notice identifies issues on which the Department is especially interested in obtaining the public's views.",
+        "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-15",
+        "doc_type": "Notice",
+        "title_raw": "Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama",
+        "abstract_raw": "In accordance with the Harmonized Tariff Schedule of the United States (HTSUS), the Office of the United States Trade Representative (USTR) is providing notice of its determination of the trade surplus in certain sugar and syrup goods and sugar-containing products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama. The level of a country's trade surplus in these goods relates to the quantity of sugar and syrup goods and sugar-containing products for which the United States grants preferential tariff treatment under (i) the United States-Chile Free Trade Agreement (Chile FTA); (ii) the United States-Morocco Free Trade Agreement (Morocco FTA); (iii) the Dominican Republic-Central America-United States Free Trade Agreement (CAFTA-DR); (iv) the United States-Peru Trade Promotion Agreement (Peru TPA); (v) the United States-Colombia Trade Promotion Agreement (Colombia TPA); and (vi) the United States-Panama Trade Promotion Agreement (Panama TPA).",
+        "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25497/determination-of-trade-surplus-in-certain-sugar-and-syrup-goods-and-sugar-containing-products-of"
+      },
+      {
+        "source_cn": "美国联邦公报（商务部与贸易代表办公室法定文件）",
+        "date": "2026-12-15",
+        "doc_type": "Notice",
+        "title_raw": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+        "abstract_raw": "This notice announces the procedures for companies that manufacture Unmanned Aircraft Systems (UAS) and UAS components to apply for company-specific agreements with the Department of Commerce (Commerce) to onshore in the United States manufacturing of such products. Companies that enter into such agreements are eligible for a reduction of Section 232 Tariffs for imports of their UAS and UAS components.",
+        "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas"
+      }
+    ],
+    "ustr_and_bea_releases": [
+      {
+        "source_cn": "美国贸易代表办公室（USTR）",
+        "date": "2026-12-23",
+        "title_raw": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+        "link": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex"
+      },
+      {
+        "source_cn": "美国贸易代表办公室（USTR）",
+        "date": "2026-12-23",
+        "title_raw": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Javid de Mexico",
+        "link": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico"
+      },
+      {
+        "source_cn": "美国贸易代表办公室（USTR）",
+        "date": "2026-12-21",
+        "title_raw": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
+        "link": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers"
+      },
+      {
+        "source_cn": "美国贸易代表办公室（USTR）",
+        "date": "2026-12-17",
+        "title_raw": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+        "link": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit"
+      },
+      {
+        "source_cn": "美国贸易代表办公室（USTR）",
+        "date": "2026-12-16",
+        "title_raw": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
+        "link": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia"
+      },
+      {
+        "source_cn": "美国贸易代表办公室（USTR）",
+        "date": "2026-12-16",
+        "title_raw": "Fact Sheet: The United States and Colombia Reach a Framework for an Agreement on Reciprocal Trade",
+        "link": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+      },
+      {
+        "source_cn": "美国贸易代表办公室（USTR）",
+        "date": "2026-12-16",
+        "title_raw": "The United States Calls for a More Member-Driven World Trade Organization to Achieve Meaningful Reform and Secure Lasting Benefits for American Workers",
+        "link": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-12-23",
+        "title_raw": "Personal Income and Outlays, November 2026",
+        "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-12-23",
+        "title_raw": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+        "link": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-12-18",
+        "title_raw": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+        "link": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-12-10",
+        "title_raw": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+        "link": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-12-08",
+        "title_raw": "U.S. International Trade in Goods and Services, October 2026",
+        "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-12-02",
+        "title_raw": "GDP by County and Personal Income by County, 2025",
+        "link": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-11-25",
+        "title_raw": "Personal Income and Outlays, October 2026",
+        "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+      },
+      {
+        "source_cn": "美国经济分析局（BEA）",
+        "date": "2026-11-20",
+        "title_raw": "Activities of U.S. Multinational Enterprises, 2024",
+        "link": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024"
+      }
+    ],
+    "ecb_releases": [
+      {
+        "source_cn": "欧洲中央银行官方公报",
+        "date": "2026-12-24",
+        "title_raw": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+        "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+      },
+      {
+        "source_cn": "欧洲中央银行官方公报",
+        "date": "2026-12-21",
+        "title_raw": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+      },
+      {
+        "source_cn": "欧洲中央银行官方公报",
+        "date": "2026-12-21",
+        "title_raw": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+        "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+      },
+      {
+        "source_cn": "欧洲中央银行官方公报",
+        "date": "2026-12-21",
+        "title_raw": "Philip R. Lane: The December 2026 monetary policy decision",
+        "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+      },
+      {
+        "source_cn": "欧洲中央银行官方公报",
+        "date": "2026-12-18",
+        "title_raw": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+        "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+      }
+    ],
+    "sec_8k_filings": [
+      {
+        "symbol": "CRWD",
+        "name_cn": "众击安全",
+        "filing_date": "2026-12-23",
+        "form": "8-K",
+        "item_codes": [
+          "5.02",
+          "9.01"
+        ],
+        "items_cn": "董事或核心高级管理人员离任、复职或新任变动",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm"
+      },
+      {
+        "symbol": "SNPS",
+        "name_cn": "新思科技",
+        "filing_date": "2026-12-17",
+        "form": "8-K",
+        "item_codes": [
+          "8.01"
+        ],
+        "items_cn": "公司主动披露的其他法定重大事项",
+        "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm"
+      },
+      {
+        "symbol": "MU",
+        "name_cn": "美光科技",
+        "filing_date": "2026-12-17",
+        "form": "8-K",
+        "item_codes": [
+          "2.02",
+          "9.01"
+        ],
+        "items_cn": "正式披露季度或年度经营业绩与财务状况",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+      },
+      {
+        "symbol": "CRWD",
+        "name_cn": "众击安全",
+        "filing_date": "2026-12-17",
+        "form": "425",
+        "item_codes": [
+          "425"
+        ],
+        "items_cn": "上市公司重大换股并购或合并事项法定披露文件",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926138010/tm2630454d24_425.htm"
+      },
+      {
+        "symbol": "SNPS",
+        "name_cn": "新思科技",
+        "filing_date": "2026-12-14",
+        "form": "8-K",
+        "item_codes": [
+          "5.02"
+        ],
+        "items_cn": "董事或核心高级管理人员离任、复职或新任变动",
+        "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm"
+      },
+      {
+        "symbol": "CRWD",
+        "name_cn": "众击安全",
+        "filing_date": "2026-12-11",
+        "form": "425",
+        "item_codes": [
+          "425"
+        ],
+        "items_cn": "上市公司重大换股并购或合并事项法定披露文件",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926136484/tm2630454d23_425.htm"
+      },
+      {
+        "symbol": "PANW",
+        "name_cn": "派拓网络",
+        "filing_date": "2026-12-10",
+        "form": "8-K",
+        "item_codes": [
+          "5.02",
+          "5.07",
+          "9.01"
+        ],
+        "items_cn": "董事或核心高级管理人员离任、复职或新任变动；年度或特别股东大会表决结果披露",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/d141289d8k.htm"
+      }
+    ],
+    "errors": []
+  }
+}

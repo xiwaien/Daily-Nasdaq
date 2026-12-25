@@ -58,9 +58,22 @@ MATURITY_COLS: list[tuple[str, str, float]] = [
 
 
 def _http_get(url: str, timeout: int = 15) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+    import time
+    candidates = [url]
+    if "query1.finance.yahoo.com" in url:
+        candidates.append(url.replace("query1.finance.yahoo.com", "query2.finance.yahoo.com"))
+    last_exc: Exception | None = None
+    for attempt in range(3):
+        target = candidates[attempt % len(candidates)]
+        try:
+            req = urllib.request.Request(target, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", errors="ignore")
+        except Exception as exc:
+            last_exc = exc
+            time.sleep(0.8 * (attempt + 1))
+    assert last_exc is not None
+    raise last_exc
 
 
 def fetch_yahoo_series(symbol: str, range_str: str = "2y") -> dict[str, float]:
@@ -69,12 +82,23 @@ def fetch_yahoo_series(symbol: str, range_str: str = "2y") -> dict[str, float]:
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{encoded}?range={range_str}&interval=1d"
     payload = json.loads(_http_get(url))
     res = payload["chart"]["result"][0]
+    meta = res["meta"]
+    reg_price = meta.get("regularMarketPrice")
+    reg_time = meta.get("regularMarketTime")
+    reg_dt = (
+        datetime.fromtimestamp(reg_time, tz=timezone.utc).strftime("%Y-%m-%d")
+        if reg_time is not None
+        else None
+    )
     timestamps = res["timestamp"]
     closes = res["indicators"]["quote"][0]["close"]
+    last_idx = len(timestamps) - 1
     series: dict[str, float] = {}
-    for ts, c in zip(timestamps, closes):
+    for i, (ts, c) in enumerate(zip(timestamps, closes)):
+        dt_str = datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
+        if c is None and i == last_idx and reg_price is not None and reg_dt == dt_str:
+            c = float(reg_price)
         if c is not None:
-            dt_str = datetime.fromtimestamp(ts, tz=timezone.utc).strftime("%Y-%m-%d")
             series[dt_str] = round(float(c), 4)
     return series
 
